@@ -17,7 +17,9 @@ updates:
         patterns: ["*"]
 
   - package-ecosystem: pip
-    directory: "/"
+    directories:
+      - "/"
+      - "/compat"
     schedule:
       interval: monthly
     open-pull-requests-limit: 1
